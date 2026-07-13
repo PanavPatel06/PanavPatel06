@@ -1,13 +1,19 @@
-<div align="center">
+<!-- ─────────────────────────── HERO ─────────────────────────── -->
+
+<table width="100%">
+<tr>
+<td><sub>＋</sub></td>
+<td align="right"><sub>＋</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
 <br/>
 
-<!-- Eyebrow -->
 <samp>▚▞&nbsp;&nbsp;S O F T W A R E &nbsp;·&nbsp; E N G I N E E R</samp>
 
 <br/><br/>
 
-<!-- Hero -->
 <h1>Panav Patel</h1>
 
 <samp>Building digital systems with performance & scale.</samp>
@@ -16,42 +22,39 @@
 
 <br/><br/>
 
-<!-- Status -->
 <img src="https://img.shields.io/badge/●-BUILDING_SCALABLE_WEB_PLATFORMS-161b22?style=flat-square&labelColor=161b22&color=161b22&logoColor=3fb950" alt=""/>&nbsp;<img src="https://img.shields.io/badge/-OPEN_TO_COLLABORATION-161b22?style=flat-square" alt=""/>
 
 <br/><br/>
 
-<!-- Links — quiet, outline-style -->
 <a href="https://panavpatel06.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logo=googlechrome&logoColor=8b949e" /></a>
 <a href="https://www.linkedin.com/in/panavbpatel"><img src="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=8b949e" /></a>
 <a href="https://leetcode.com/u/papanav/"><img src="https://img.shields.io/badge/LEETCODE-0d1117?style=flat-square&logo=leetcode&logoColor=8b949e" /></a>
 <a href="https://x.com/PanavPatel06"><img src="https://img.shields.io/badge/X-0d1117?style=flat-square&logo=x&logoColor=8b949e" /></a>
 <a href="mailto:panavbpatel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square&logo=gmail&logoColor=8b949e" /></a>
 
-<br/><br/>
+<br/>
 
-<!-- Hero stats -->
-<table>
+</td>
+</tr>
 <tr>
-<td align="center" width="140"><h3>4+</h3><sub>P R O J E C T S</sub></td>
-<td align="center" width="140"><h3>3</h3><sub>I N T E R N S H I P S</sub></td>
-<td align="center" width="140"><h3>10+</h3><sub>T E C H N O L O G I E S</sub></td>
+<td align="center" width="50%"><h3>4+</h3><sub>P R O J E C T S</sub></td>
+<td align="center" width="50%"><h3>3</h3><sub>I N T E R N S H I P S</sub></td>
 </tr>
 </table>
 
-</div>
-
 <br/>
 
----
+<!-- ─────────────────────────── 01 · ABOUT ─────────────────────────── -->
 
-<samp>▞▚&nbsp;&nbsp;01 · A B O U T</samp>
+<table width="100%">
+<tr>
+<td><samp>▞▚&nbsp;&nbsp;01 · A B O U T</samp></td>
+<td align="right"><sub>＋</sub></td>
+</tr>
+<tr>
+<td colspan="2">
 
 ## The systems I build are as fast as they are elegant.
-
-<table>
-<tr>
-<td>
 
 Full-stack developer focused on **web platform engineering**, **database optimization**, and **performance-oriented design** — currently exploring Gemini AI and system design.
 
@@ -68,9 +71,15 @@ ask_about:  React, Node, FastAPI
 
 <br/>
 
----
+<!-- ─────────────────────────── 02 · STACK ─────────────────────────── -->
 
-<samp>▚▚&nbsp;&nbsp;02 · S T A C K</samp>
+<table width="100%">
+<tr>
+<td><samp>▚▚&nbsp;&nbsp;02 · S T A C K</samp></td>
+<td align="right"><sub>＋</sub></td>
+</tr>
+<tr>
+<td colspan="2">
 
 ## Tools of the trade.
 
@@ -125,15 +134,25 @@ ask_about:  React, Node, FastAPI
 <br/>
 </div>
 
+</td>
+</tr>
+</table>
+
 <br/>
 
----
+<!-- ─────────────────────────── 03 · WORK ─────────────────────────── -->
 
-<samp>▞▞&nbsp;&nbsp;03 · W O R K</samp>
+<table width="100%">
+<tr>
+<td colspan="2"><samp>▞▞&nbsp;&nbsp;03 · W O R K</samp></td>
+</tr>
+<tr>
+<td colspan="2">
 
 ## Featured projects.
 
-<table>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -143,7 +162,7 @@ ask_about:  React, Node, FastAPI
 
 A sustainable fashion platform enabling users to exchange unused clothing through direct swaps or a point-based redemption system — reducing textile waste through garment reuse.
 
-<a href="https://github.com/PanavPatel06/ReWear"><img src="https://img.shields.io/badge/CODE_→-0d1117?style=flat-square" /></a> <a href="https://re-wear-sage.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-0d1117?style=flat-square&labelColor=0d1117&color=0d1117&logoColor=3fb950" /></a>
+<a href="https://github.com/PanavPatel06/ReWear"><img src="https://img.shields.io/badge/CODE_→-0d1117?style=flat-square" /></a> <a href="https://re-wear-sage.vercel.app"><img src="https://img.shields.io/badge/●_LIVE-0d1117?style=flat-square" /></a>
 
 </td>
 <td width="50%" valign="top">
@@ -186,20 +205,26 @@ A performance-driven developer portfolio featuring custom cursor tracking, GSAP 
 
 <br/>
 
----
+<!-- ─────────────────────────── 04 · ACTIVITY ─────────────────────────── -->
 
-<samp>▚▞&nbsp;&nbsp;04 · A C T I V I T Y</samp>
+<table width="100%">
+<tr>
+<td><samp>▚▞&nbsp;&nbsp;04 · A C T I V I T Y</samp></td>
+<td align="right"><sub>＋</sub></td>
+</tr>
+<tr>
+<td colspan="2">
 
 ## Working 24/7.
 
 <div align="center">
 <br/>
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=PanavPatel06&show_icons=true&hide_border=true&bg_color=00000000&title_color=8b949e&icon_color=3fb950&text_color=8b949e&ring_color=3fb950&hide_title=false" />&nbsp;<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PanavPatel06&layout=compact&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e&langs_count=8" />
+<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=PanavPatel06&show_icons=true&hide_border=true&bg_color=00000000&title_color=8b949e&icon_color=3fb950&text_color=8b949e&ring_color=3fb950&hide_title=false" />&nbsp;<img height="170em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=PanavPatel06&layout=compact&hide_border=true&bg_color=00000000&title_color=8b949e&text_color=8b949e&langs_count=8" />
 
 <br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=PanavPatel06&hide_border=true&background=00000000&stroke=00000000&ring=3fb950&fire=3fb950&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=8b949e&dates=484f58" />
+<img src="https://streak-stats.demolab.com/?user=PanavPatel06&hide_border=true&background=00000000&stroke=00000000&ring=3fb950&fire=3fb950&currStreakLabel=8b949e&sideLabels=8b949e&currStreakNum=e6edf3&sideNums=8b949e&dates=484f58" />
 
 <br/><br/>
 
@@ -208,28 +233,55 @@ A performance-driven developer portfolio featuring custom cursor tracking, GSAP 
 <br/>
 </div>
 
+</td>
+</tr>
+</table>
+
 <br/>
 
----
+<!-- ─────────────────────────── 05 · EXPERIENCE ─────────────────────────── -->
 
-<samp>▞▚&nbsp;&nbsp;05 · E X P E R I E N C E</samp>
+<table width="100%">
+<tr>
+<td colspan="3"><samp>▞▚&nbsp;&nbsp;05 · E X P E R I E N C E</samp></td>
+</tr>
+<tr>
+<td colspan="3">
 
 ## Where I've worked.
 
-| | ROLE | COMPANY | PERIOD |
-|:--|:-----|:--------|:-------|
-| `●` | Software Engineering Intern | Technous Infotech | `DEC 2025 — JAN 2026` |
-| `○` | Technical Intern | Chhoti Si Asha | `JUN 2025` |
-| `○` | Web Development Intern | Corizo | `FEB 2025 — MAR 2025` |
+</td>
+</tr>
+<tr>
+<td><code>●</code> &nbsp;<strong>Software Engineering Intern</strong></td>
+<td>Technous Infotech</td>
+<td align="right"><code>DEC 2025 — JAN 2026</code></td>
+</tr>
+<tr>
+<td><code>○</code> &nbsp;Technical Intern</td>
+<td>Chhoti Si Asha</td>
+<td align="right"><code>JUN 2025</code></td>
+</tr>
+<tr>
+<td><code>○</code> &nbsp;Web Development Intern</td>
+<td>Corizo</td>
+<td align="right"><code>FEB 2025 — MAR 2025</code></td>
+</tr>
+</table>
 
 <br/>
 
----
+<!-- ─────────────────────────── 06 · CONTACT ─────────────────────────── -->
 
-<div align="center">
+<table width="100%">
+<tr>
+<td><samp>▚▚&nbsp;&nbsp;06 · C O N T A C T</samp></td>
+<td align="right"><sub>＋</sub></td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
 <br/>
-
-<samp>▚▚&nbsp;&nbsp;06 · C O N T A C T</samp>
 
 ## Let's build something.
 
@@ -243,10 +295,16 @@ A performance-driven developer portfolio featuring custom cursor tracking, GSAP 
 &nbsp;
 <a href="https://www.linkedin.com/in/panavbpatel"><img src="https://img.shields.io/badge/CONNECT-0d1117?style=flat-square" /></a>
 
-<br/><br/><br/>
+<br/><br/>
 
 <sub>© 2026 PANAV PATEL &nbsp;·&nbsp; <img src="https://komarev.com/ghpvc/?username=PanavPatel06&color=161b22&style=flat-square&label=VIEWS" align="middle" /></sub>
 
 <br/>
 
-</div>
+</td>
+</tr>
+<tr>
+<td><sub>＋</sub></td>
+<td align="right"><sub>＋</sub></td>
+</tr>
+</table>
