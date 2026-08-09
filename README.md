@@ -15,7 +15,7 @@
 
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 ## About
 
@@ -32,7 +32,7 @@ const panav = {
 };
 ```
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 ## Tech Stack
 
@@ -94,7 +94,7 @@ const panav = {
 </tr>
 </table>
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 ## Featured Projects
 
@@ -161,7 +161,7 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 </tr>
 </table>
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 ## Experience
 
@@ -174,7 +174,7 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 **Web Development Intern** · Corizo, Gandhinagar · *Feb 2025 — Mar 2025* · <a href="https://drive.google.com/file/d/15IpSPbrohJwMdBqa3HogNjqwJ2YoG8OV/view?usp=drive_link">certificate</a>
 > Shipped **10+ responsive components** and **10+ frontend enhancements** in HTML/CSS/JavaScript, improving cross-device compatibility through debugging, testing, and optimisation.
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 ## Education
 
@@ -182,14 +182,23 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 
 <samp>Data Structures &amp; Algorithms · Operating Systems · Database Management · Computer Networks · Machine Learning</samp>
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 ## GitHub Analytics
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=PanavPatel06&show_icons=true&hide_border=true&bg_color=0d1117&title_color=a371f7&icon_color=6e40c9&text_color=8b949e&ring_color=6e40c9" alt="GitHub stats" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PanavPatel06&layout=compact&hide_border=true&bg_color=0d1117&title_color=a371f7&text_color=8b949e&langs_count=8" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PanavPatel06&theme=github_dark" width="96%" alt="Profile summary" />
+
+<br/>
+
+<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PanavPatel06&theme=github_dark" alt="Top languages by repo" />
+<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PanavPatel06&theme=github_dark" alt="Top languages by commit" />
+
+<br/>
+
+<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PanavPatel06&theme=github_dark" alt="GitHub stats" />
+<img height="190em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PanavPatel06&theme=github_dark&utcOffset=5.5" alt="Productive time" />
 
 <br/><br/>
 
@@ -197,11 +206,11 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PanavPatel06&hide_border=true&bg_color=0d1117&color=8b949e&line=6e40c9&point=a371f7&area=true&area_color=6e40c9" width="96%" alt="Contribution graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PanavPatel06&hide_border=true&bg_color=0d1117&color=8b949e&line=6e40c9&point=a371f7&area=true&area_color=6e40c9&custom_title=Contribution%20Activity" width="96%" alt="Contribution graph" />
 
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
 
 <div align="center">
 
