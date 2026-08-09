@@ -15,7 +15,7 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 ## About
 
@@ -32,7 +32,7 @@ const panav = {
 };
 ```
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 ## Tech Stack
 
@@ -94,7 +94,7 @@ const panav = {
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 ## Featured Projects
 
@@ -161,7 +161,7 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 ## Experience
 
@@ -174,7 +174,7 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 **Web Development Intern** · Corizo, Gandhinagar · *Feb 2025 — Mar 2025* · <a href="https://drive.google.com/file/d/15IpSPbrohJwMdBqa3HogNjqwJ2YoG8OV/view?usp=drive_link">certificate</a>
 > Shipped **10+ responsive components** and **10+ frontend enhancements** in HTML/CSS/JavaScript, improving cross-device compatibility through debugging, testing, and optimisation.
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 ## Education
 
@@ -182,7 +182,7 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 
 <samp>Data Structures &amp; Algorithms · Operating Systems · Database Management · Computer Networks · Machine Learning</samp>
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 ## GitHub Analytics
 
@@ -210,7 +210,7 @@ Built to cut textile waste by making garment reuse the path of least resistance,
 
 </div>
 
-<img src="https://raw.githubusercontent.com/trinib/trinib/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%" alt="" />
+<br/>
 
 <div align="center">
 
