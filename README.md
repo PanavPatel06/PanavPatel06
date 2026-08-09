@@ -111,6 +111,7 @@ Multi-tenant asset &amp; resource management serving many organisations from a s
 **30 REST endpoints** over a **14-model Postgres schema** — 409s on double-allocation and overlapping bookings, a strict maintenance state machine, and transactional transfers that keep asset history gap-free.
 
 <a href="https://github.com/PanavPatel06/AssetFlow"><img src="https://img.shields.io/badge/Code-6e40c9?style=flat-square&logo=github&logoColor=white" alt="Code" /></a>
+<a href="https://asset-flow-tan-beta.vercel.app/"><img src="https://img.shields.io/badge/Live-00C7B7?style=flat-square&logo=vercel&logoColor=white" alt="Live demo" /></a>
 
 </td>
 <td width="50%" valign="top">
