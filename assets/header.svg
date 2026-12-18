@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="148" viewBox="0 0 800 148" role="img" aria-label="Panav Patel — Full-Stack Development and Applied AI">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="798" height="146" rx="12" />
+    </clipPath>
+
+    <linearGradient id="accent-sweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e40c9" stop-opacity="0" />
+      <stop offset="35%" stop-color="#8b5cf6" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#38bdf8" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#6e40c9" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .sans {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      }
+      .fade-1 {
+        opacity: 0;
+        animation: fadeInUp 0.6s ease-out forwards;
+      }
+      .fade-2 {
+        opacity: 0;
+        animation: fadeInUp 0.6s ease-out 0.15s forwards;
+      }
+      .fade-3 {
+        opacity: 0;
+        animation: fadeInUp 0.6s ease-out 0.3s forwards;
+      }
+      .pulse-ring {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: pulseRing 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .sweep-bar {
+        animation: sweep 5.5s ease-in-out infinite;
+      }
+
+      @keyframes fadeInUp {
+        from {
+          opacity: 0;
+          transform: translateY(6px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes pulseRing {
+        0% {
+          transform: scale(0.8);
+          opacity: 0.75;
+        }
+        70% {
+          transform: scale(2.2);
+          opacity: 0;
+        }
+        100% {
+          transform: scale(2.2);
+          opacity: 0;
+        }
+      }
+
+      @keyframes sweep {
+        0% {
+          transform: translateX(-280px);
+        }
+        50% {
+          transform: translateX(620px);
+        }
+        100% {
+          transform: translateX(-280px);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .fade-1, .fade-2, .fade-3 {
+          opacity: 1;
+          animation: none;
+        }
+        .pulse-ring, .sweep-bar {
+          animation: none;
+        }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="798" height="146" rx="12" fill="#0d1117" />
+
+    <!-- Subtle animated bottom hairline -->
+    <rect x="0" y="145" width="800" height="2" fill="#21262d" />
+    <rect class="sweep-bar" x="0" y="145" width="320" height="2" fill="url(#accent-sweep)" />
+  </g>
+
+  <rect x="1" y="1" width="798" height="146" rx="12" fill="none" stroke="#30363d" stroke-width="1" />
+
+  <!-- Left Content -->
+  <text x="32" y="54" class="sans fade-1" font-size="30" font-weight="600" fill="#f0f6fc" letter-spacing="-0.4">Panav Patel</text>
+  <text x="32" y="86" class="sans fade-2" font-size="14.5" font-weight="500" fill="#c9d1d9">Full-Stack Development &amp; Applied AI  ·  B.Tech CS @ PDEU (9.14 CGPA)</text>
+  <text x="32" y="112" class="sans fade-3" font-size="12.5" font-weight="400" fill="#8b949e">Gandhinagar, Gujarat, India</text>
+
+  <!-- Right Availability Pill -->
+  <g class="fade-2">
+    <rect x="634" y="31" width="134" height="30" rx="15" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <circle class="pulse-ring" cx="652" cy="46" r="4" fill="#3fb950" />
+    <circle cx="652" cy="46" r="4" fill="#3fb950" />
+    <text x="665" y="50" class="sans" font-size="12" font-weight="500" fill="#c9d1d9">Open to Roles</text>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="16" viewBox="0 0 800 16" role="presentation">
+  <defs>
+    <linearGradient id="line-glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6e40c9" stop-opacity="0" />
+      <stop offset="50%" stop-color="#8b5cf6" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+
+    <style>
+      .glow {
+        animation: glide 6.5s ease-in-out infinite;
+      }
+      @keyframes glide {
+        0% {
+          transform: translateX(-180px);
+        }
+        50% {
+          transform: translateX(680px);
+        }
+        100% {
+          transform: translateX(-180px);
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .glow {
+          animation: none;
+          opacity: 0;
+        }
+      }
+    </style>
+  </defs>
+
+  <rect x="0" y="7.5" width="800" height="1" fill="#30363d" opacity="0.55" />
+  <rect class="glow" x="0" y="7.25" width="200" height="1.5" fill="url(#line-glow)" />
+</svg>
