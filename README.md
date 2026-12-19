@@ -76,7 +76,7 @@ Full-stack bookstore with transactional checkout, role-based authentication, a l
 </p>
 
 <p align="center">
-  <img width="95%" src="https://github-act-graph.rodriaum.com/graph?username=PanavPatel06&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Panav's GitHub contribution graph" />
+  <img width="95%" src="https://readme-stats-theta-sepia.vercel.app/api/activity-graph?username=PanavPatel06&theme=dark&days=365&hide_metrics=true&line_color=%23c9d1d9&area_color=%238b949e" alt="Panav's GitHub contribution activity over the last 365 days" />
 </p>
 
 <p align="center">Open to full-stack and applied AI opportunities · <a href="mailto:panavbpatel@gmail.com">Get in touch</a></p>
