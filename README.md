@@ -1,73 +1,82 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Panav Patel — Learn Build Ship Repeat" />
+  <img src="./assets/hero-monochrome.svg" width="100%" alt="Welcome to Panav's GitHub" />
 </p>
 
 <p align="center">
-  <a href="https://panavpatel06.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-254b45?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/panavbpatel"><img src="https://img.shields.io/badge/LINKEDIN-254b45?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:panavbpatel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-254b45?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://leetcode.com/u/papanav/"><img src="https://img.shields.io/badge/LEETCODE-254b45?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://www.linkedin.com/in/panavbpatel"><img src="https://img.shields.io/badge/LINKEDIN-171717?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://panavpatel06.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="mailto:panavbpatel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-171717?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/papanav/"><img src="https://img.shields.io/badge/LEETCODE-171717?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
 </p>
 
-```text
-panav@pdeu:~$ whoami
-> computer science undergraduate at PDEU, Gandhinagar
-> building full-stack products and exploring applied AI
-> currently open to full-stack and applied AI opportunities
-```
+<hr />
 
-Internship experience across automation, software engineering, and web development · Odoo All India Hackathon finalist
+<h2 align="center">About me</h2>
 
-<img src="./assets/section-experience.svg" width="100%" alt="My Experience" />
+I'm **Panav Patel**, a Computer Science undergraduate at **PDEU** focused on full-stack development and applied AI. I enjoy turning practical problems into useful software, from multi-tenant platforms to automation tools.
 
-### Ajanisutha 3Space
-**IT and Automation Intern** · Gandhinagar, Gujarat · `Aug 2026 – Present`
+<p align="center">B.Tech Computer Science · PDEU · 9.14 CGPA</p>
 
-- Built an HR automation tool that reduced manual workload by **50%**, plus a tracker for project progress and employee contributions.
-- Helped establish IT workflows and improved the company website frontend.
+<hr />
 
-### Technous Infotech
-**Software Engineering Intern** · Ahmedabad, Gujarat · `Dec 2025 – Jan 2026`
+<h2 align="center">Experience</h2>
 
-- Refined **20+ PDFs** in an AI OCR pipeline, reducing extraction errors by **30%**.
-- Integrated **10+ APIs** and WebSocket services with **99%+** real-time data transmission reliability.
+**Ajanisutha 3Space** · IT and Automation Intern · `Aug 2026 – Present`  
+Built an HR automation tool that cut manual workload by **50%**, a project progress tracker, and frontend improvements to the company website.
 
-### Corizo
-**Web Development Intern** · Gandhinagar, Gujarat · `Feb 2025 – Mar 2025`
+**Technous Infotech** · Software Engineering Intern · `Dec 2025 – Jan 2026`  
+Refined **20+ PDFs** for an AI OCR pipeline, reducing extraction errors by **30%**; integrated **10+ APIs** and WebSocket services with **99%+** data transmission reliability.
 
-- Built **10+ responsive components** and delivered **10+ frontend enhancements** using HTML, CSS, and JavaScript.
+**Corizo** · Web Development Intern · `Feb 2025 – Mar 2025`  
+Built **10+ responsive components** and delivered **10+ frontend enhancements** using HTML, CSS, and JavaScript.
 
-<img src="./assets/section-work.svg" width="100%" alt="Things I've made" />
+<hr />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="./assets/assetflow-preview.svg" width="100%" alt="Illustrative AssetFlow dashboard preview" />
-      <h3>AssetFlow</h3>
-      <p>Multi-tenant asset management with organization-scoped access, shared role permissions, and transactional workflows. 30 REST endpoints · 14-model PostgreSQL schema.</p>
-      <p><code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Auth.js</code></p>
-      <a href="https://github.com/PanavPatel06/AssetFlow">Code</a> · <a href="https://asset-flow-tan-beta.vercel.app/">Live demo</a>
-    </td>
-    <td width="50%" valign="top">
-      <img src="./assets/ebook-preview.svg" width="100%" alt="Illustrative E-book Store storefront preview" />
-      <h3>E-book Store</h3>
-      <p>Full-stack bookstore with transactional checkout, role-based authentication, and a live SQL playground with query telemetry and an ER schema visualizer.</p>
-      <p><code>React</code> <code>FastAPI</code> <code>SQLite</code></p>
-      <a href="https://github.com/PanavPatel06/E-book-Store">Code</a> · <a href="https://e-book-store-05us.onrender.com">Live demo</a>
-    </td>
-  </tr>
-</table>
+<h2 align="center">Selected projects</h2>
 
-<img src="./assets/section-toolbox.svg" width="100%" alt="My toolbox" />
+### AssetFlow · Multi-Tenant Asset Management
+
+Multi-tenant platform with organization-scoped access, shared role permissions, and transactional asset workflows. Built **30 REST endpoints** over a **14-model PostgreSQL schema**.
+
+`Next.js` · `React` · `PostgreSQL` · `Prisma` · `Auth.js`
+
+[Code](https://github.com/PanavPatel06/AssetFlow) · [Live demo](https://asset-flow-tan-beta.vercel.app/)
+
+### E-book Store · E-Commerce & Database Showcase
+
+Full-stack bookstore with transactional checkout, role-based authentication, a live SQL playground, query telemetry, and an ER schema visualizer.
+
+`React` · `FastAPI` · `SQLite`
+
+[Code](https://github.com/PanavPatel06/E-book-Store) · [Live demo](https://e-book-store-05us.onrender.com)
+
+<hr />
+
+<h2 align="center">Technologies</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,express,postgres,mongodb,sqlite,git&theme=light" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, SQLite, Git" />
+  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-171717?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/React-171717?style=for-the-badge&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-171717?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-171717?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-171717?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MongoDB-171717?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-171717?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
 </p>
 
-**Also used:** FastAPI · Prisma · MySQL · Tailwind CSS · WebSockets
+<hr />
+
+<h2 align="center">GitHub statistics</h2>
 
 <p align="center">
-  <strong>B.Tech Computer Science · PDEU · 9.14 CGPA</strong>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PanavPatel06&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&icon_color=ffffff" alt="Panav's GitHub statistics" />
+  <img height="165" src="https://streak-stats.demolab.com?user=PanavPatel06&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="Panav's contribution streak" />
 </p>
 
-<p align="center">Say hello: <a href="mailto:panavbpatel@gmail.com">panavbpatel@gmail.com</a></p>
+<p align="center">
+  <img width="95%" src="https://github-act-graph.rodriaum.com/graph?username=PanavPatel06&bg_color=0d1117&color=c9d1d9&line=ffffff&point=ffffff&area=true&hide_border=true" alt="Panav's GitHub contribution graph" />
+</p>
+
+<p align="center">Open to full-stack and applied AI opportunities · <a href="mailto:panavbpatel@gmail.com">Get in touch</a></p>

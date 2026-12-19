@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-label="Welcome to Panav's GitHub">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7d7d7"/><stop offset=".68" stop-color="#f4f4f4"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <pattern id="grain" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="3" r=".7" fill="#333" opacity=".15"/><circle cx="9" cy="8" r=".6" fill="#333" opacity=".12"/></pattern>
+  </defs>
+  <rect width="1200" height="350" rx="12" fill="url(#sky)"/>
+  <rect width="1200" height="350" rx="12" fill="url(#grain)" opacity=".45"/>
+  <text x="600" y="119" text-anchor="middle" fill="#202020" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="700">Welcome to Panav's GitHub</text>
+  <text x="600" y="158" text-anchor="middle" fill="#303030" font-family="monospace" font-size="18">&lt;/&gt;</text>
+  <path d="M0 221c116-4 119-63 233-48 113 15 118 60 241 54 121-6 151-62 266-48 119 14 140 66 267 51 89-11 113-41 193-34v154H0z" fill="#191919"/>
+  <path d="M0 247c100-16 179-30 271-8 63 15 97 46 176 41 89-5 147-57 231-46 70 9 115 52 189 47 93-6 191-57 333-30v99H0z" fill="#090909"/>
+  <path d="M632 219c-31 27-39 49-21 72 15 20 47 28 53 59h123c-20-35-61-45-76-69-15-23-9-42 13-65z" fill="#ececec"/>
+  <path d="M651 224c-18 20-23 38-11 55 12 18 40 28 53 51" fill="none" stroke="#c9c9c9" stroke-width="3"/>
+</svg>
