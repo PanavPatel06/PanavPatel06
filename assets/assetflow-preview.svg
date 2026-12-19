@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-label="AssetFlow dashboard illustration">
+  <rect width="900" height="480" rx="18" fill="#f1eee7"/><rect x="18" y="18" width="864" height="444" rx="12" fill="#fff" stroke="#d9d5cc"/>
+  <rect x="18" y="18" width="176" height="444" rx="12" fill="#202521"/><rect x="170" y="18" width="24" height="444" fill="#202521"/>
+  <circle cx="48" cy="51" r="13" fill="#d8e4d0"/><text x="72" y="56" fill="#f4f2eb" font-family="Arial,sans-serif" font-size="16" font-weight="700">AssetFlow</text>
+  <g fill="#b8c0b6" font-family="Arial,sans-serif" font-size="13"><text x="40" y="112">Overview</text><text x="40" y="153">Assets</text><text x="40" y="194">Bookings</text><text x="40" y="235">Maintenance</text><text x="40" y="276">People</text></g>
+  <rect x="32" y="91" width="142" height="34" rx="7" fill="#39453b"/>
+  <text x="228" y="69" fill="#252a26" font-family="Arial,sans-serif" font-size="23" font-weight="700">Overview</text><text x="228" y="94" fill="#777c75" font-family="Arial,sans-serif" font-size="12">Workspace · Acme Studio</text>
+  <rect x="228" y="119" width="188" height="96" rx="9" fill="#f8f7f3" stroke="#e4e1d9"/><rect x="436" y="119" width="188" height="96" rx="9" fill="#f8f7f3" stroke="#e4e1d9"/><rect x="644" y="119" width="208" height="96" rx="9" fill="#f8f7f3" stroke="#e4e1d9"/>
+  <g fill="#777c75" font-family="Arial,sans-serif" font-size="12"><text x="247" y="147">TOTAL ASSETS</text><text x="455" y="147">IN USE</text><text x="663" y="147">AVAILABLE</text></g>
+  <g fill="#252a26" font-family="Arial,sans-serif" font-size="28" font-weight="700"><text x="247" y="189">128</text><text x="455" y="189">84</text><text x="663" y="189">44</text></g>
+  <rect x="228" y="239" width="624" height="192" rx="9" fill="#fff" stroke="#e4e1d9"/><text x="248" y="270" fill="#252a26" font-family="Arial,sans-serif" font-size="16" font-weight="700">Recent activity</text>
+  <g stroke="#ece9e2"><path d="M248 291h584M248 335h584M248 379h584"/></g>
+  <g fill="#646b64" font-family="Arial,sans-serif" font-size="12"><text x="250" y="318">MacBook Pro 14</text><text x="480" y="318">Assigned to Maya</text><text x="744" y="318">Active</text><text x="250" y="362">Sony A7 IV</text><text x="480" y="362">Returned by Arjun</text><text x="744" y="362">Available</text><text x="250" y="406">Meeting Room 2</text><text x="480" y="406">Booking confirmed</text><text x="744" y="406">Reserved</text></g>
+</svg>

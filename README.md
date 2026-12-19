@@ -1,94 +1,73 @@
-<img src="./assets/header.svg" width="100%" alt="Panav Patel — Full-Stack Development & Applied AI · B.Tech CS @ PDEU (9.14 CGPA)" />
+<p align="center">
+  <img src="./assets/hero.svg" width="100%" alt="Panav Patel — Learn Build Ship Repeat" />
+</p>
 
-[Portfolio](https://panavpatel06.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/panavbpatel) · [Email](mailto:panavbpatel@gmail.com) · [LeetCode](https://leetcode.com/u/papanav/) · [X](https://x.com/PanavPatel06)
+<p align="center">
+  <a href="https://panavpatel06.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-254b45?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/panavbpatel"><img src="https://img.shields.io/badge/LINKEDIN-254b45?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:panavbpatel@gmail.com"><img src="https://img.shields.io/badge/EMAIL-254b45?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://leetcode.com/u/papanav/"><img src="https://img.shields.io/badge/LEETCODE-254b45?style=flat-square&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+</p>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+```text
+panav@pdeu:~$ whoami
+> computer science undergraduate at PDEU, Gandhinagar
+> building full-stack products and exploring applied AI
+> currently open to full-stack and applied AI opportunities
+```
 
-Hi, I'm Panav — a Computer Science undergraduate at **Pandit Deendayal Energy University** focused on **full-stack development** and **applied AI**.
+Internship experience across automation, software engineering, and web development · Odoo All India Hackathon finalist
 
-Across **4 internships (~10 months of hands-on experience)** and hackathon builds, I've built practical products end-to-end: automating workflows, improving AI-powered OCR pipelines, designing clean relational schemas with multi-tenant isolation, and shipping real-time APIs that hold up under real usage.
+<img src="./assets/section-experience.svg" width="100%" alt="My Experience" />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+### Ajanisutha 3Space
+**IT and Automation Intern** · Gandhinagar, Gujarat · `Aug 2026 – Present`
 
-## Skills
+- Built an HR automation tool that reduced manual workload by **50%**, plus a tracker for project progress and employee contributions.
+- Helped establish IT workflows and improved the company website frontend.
 
-| Area                  | Technologies                                                             |
-| :-------------------- | :----------------------------------------------------------------------- |
-| **Languages**         | TypeScript, JavaScript, Python, C++, C, SQL, HTML/CSS, Bash              |
-| **Frontend**          | React, Next.js, Tailwind CSS, GSAP                                       |
-| **Backend & APIs**    | Node.js, Express.js, FastAPI, REST APIs, WebSockets / Socket.io, Auth.js |
-| **Databases & ORMs**  | PostgreSQL, MySQL, MongoDB, SQLite, Prisma, Mongoose, Firebase           |
-| **AI, Cloud & Tools** | Gemini AI, OCR Pipelines, Git, Vercel, Render, Cloudinary                |
+### Technous Infotech
+**Software Engineering Intern** · Ahmedabad, Gujarat · `Dec 2025 – Jan 2026`
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+- Refined **20+ PDFs** in an AI OCR pipeline, reducing extraction errors by **30%**.
+- Integrated **10+ APIs** and WebSocket services with **99%+** real-time data transmission reliability.
 
-## Experience
+### Corizo
+**Web Development Intern** · Gandhinagar, Gujarat · `Feb 2025 – Mar 2025`
 
-**Ajanisutha 3Space** — _IT and Automation Intern_ · Gandhinagar, Gujarat · `Aug 2026 – Present`
+- Built **10+ responsive components** and delivered **10+ frontend enhancements** using HTML, CSS, and JavaScript.
 
-- Built an HR automation tool that cut the team's manual workload by **50%**.
-- Helped establish core technical workflows and foundations for the newly formed IT department.
-- Built an end-to-end progress tracker for project completion and employee contributions, and upgraded the company website frontend.
+<img src="./assets/section-work.svg" width="100%" alt="Things I've made" />
 
-**Technous Infotech** — _Software Engineering Intern_ · Ahmedabad, Gujarat · `Dec 2025 – Jan 2026` · [Certificate](https://drive.google.com/file/d/1O4TFPklT1VC3-Kg0OtAhYuexD4Fx4TSb/view?usp=drive_link)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/assetflow-preview.svg" width="100%" alt="Illustrative AssetFlow dashboard preview" />
+      <h3>AssetFlow</h3>
+      <p>Multi-tenant asset management with organization-scoped access, shared role permissions, and transactional workflows. 30 REST endpoints · 14-model PostgreSQL schema.</p>
+      <p><code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code> <code>Auth.js</code></p>
+      <a href="https://github.com/PanavPatel06/AssetFlow">Code</a> · <a href="https://asset-flow-tan-beta.vercel.app/">Live demo</a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/ebook-preview.svg" width="100%" alt="Illustrative E-book Store storefront preview" />
+      <h3>E-book Store</h3>
+      <p>Full-stack bookstore with transactional checkout, role-based authentication, and a live SQL playground with query telemetry and an ER schema visualizer.</p>
+      <p><code>React</code> <code>FastAPI</code> <code>SQLite</code></p>
+      <a href="https://github.com/PanavPatel06/E-book-Store">Code</a> · <a href="https://e-book-store-05us.onrender.com">Live demo</a>
+    </td>
+  </tr>
+</table>
 
-- Improved an AI-based OCR pipeline by refining **20+ PDFs**, reducing extraction errors by **30%**.
-- Integrated **10+ APIs** and WebSocket services, maintaining **99%+** real-time data transmission reliability.
+<img src="./assets/section-toolbox.svg" width="100%" alt="My toolbox" />
 
-**Chhoti Si Asha** — _Technical Intern_ · Gandhinagar, Gujarat · `Jun 2025` · [Certificate](https://drive.google.com/file/d/1fBOMUPpxteEiya_ThblD_yXmy4uAOIJH/view?usp=drive_link)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,react,nextjs,nodejs,express,postgres,mongodb,sqlite,git&theme=light" alt="Python, TypeScript, JavaScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, SQLite, Git" />
+</p>
 
-- Built Excel dashboards across **1,000+ records**, cutting manual reporting effort by **40%** and improving reporting accuracy by **35%**.
+**Also used:** FastAPI · Prisma · MySQL · Tailwind CSS · WebSockets
 
-**Corizo** — _Web Development Intern_ · Gandhinagar, Gujarat · `Feb 2025 – Mar 2025` · [Certificate](https://drive.google.com/file/d/15IpSPbrohJwMdBqa3HogNjqwJ2YoG8OV/view?usp=drive_link)
+<p align="center">
+  <strong>B.Tech Computer Science · PDEU · 9.14 CGPA</strong>
+</p>
 
-- Built **10+ responsive web components** and delivered **10+ frontend enhancements** in HTML, CSS, and JavaScript to improve cross-device usability.
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Selected Projects
-
-### AssetFlow — Multi-Tenant Asset & Resource Management Platform
-
-`Next.js` · `React` · `PostgreSQL` · `Prisma` · `Auth.js` · `Tailwind CSS`
-
-Serves multiple organisations from one deployment, scoping every query by a session-derived organisation ID and sharing a single role-capability table between React and the API so UI gating and server authorisation never drift. Built **30 REST endpoints** over a **14-model Postgres schema** with 409 conflict checks on double-allocations, a strict maintenance state machine, and transactional transfers.
-
-[Code](https://github.com/PanavPatel06/AssetFlow) · [Live Demo](https://asset-flow-tan-beta.vercel.app/)
-
-### E-book Store — Interactive Database Showcase & E-Commerce App
-
-`React` · `FastAPI` · `SQLite` · `Render`
-
-Full-stack digital bookstore with a normalized relational schema, ACID-compliant transactional checkout with rollback handling, and RBAC authentication. Includes a live SQL playground with regex-based input sanitization, real-time query telemetry logging, and an interactive ER schema visualizer.
-
-[Code](https://github.com/PanavPatel06/E-book-Store) · [Live Demo](https://e-book-store-05us.onrender.com)
-
-### CampusKart — On-Demand Campus Delivery Platform
-
-`React` · `Node.js` · `Express` · `MongoDB` · `Socket.io`
-
-Delivers prints, stationery, and café orders across campus for **3 user roles**, backed by OTP authentication and real-time Socket.io order tracking. Includes an automated PDF-printing workflow that estimates costs from document metadata, reducing manual calculation by **90%**.
-
-[Code](https://github.com/PanavPatel06/CampusKart_) · [Live Demo](https://campuskart-pshe.onrender.com)
-
-### ReWear — Sustainable Fashion Exchange Platform
-
-`TypeScript` · `Next.js` · `Firebase` · `Gemini AI`
-
-Enables direct clothing swaps and point-based redemptions to reduce textile waste, using Gemini AI to improve listing quality and item matching.
-
-[Code](https://github.com/PanavPatel06/ReWear) · [Live Demo](https://re-wear-sage.vercel.app)
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-## Education & Highlights
-
-- **B.Tech in Computer Science** — Pandit Deendayal Energy University, Gandhinagar (**9.14 CGPA**)
-  _Coursework:_ Data Structures & Algorithms, Operating Systems, Database Management, Computer Networks, Machine Learning
-- **Odoo All India Hackathon** — Finalist
-- **Flipkart Grid** — Cleared Round 1
-- **Adobe University Hackathon** — Cleared Round 1
-
-<img src="./assets/divider.svg" width="100%" alt="" />
-
-Open to **Full-Stack & Applied AI internships and full-time roles** — feel free to reach out at [panavbpatel@gmail.com](mailto:panavbpatel@gmail.com) or connect on [LinkedIn](https://www.linkedin.com/in/panavbpatel).
+<p align="center">Say hello: <a href="mailto:panavbpatel@gmail.com">panavbpatel@gmail.com</a></p>

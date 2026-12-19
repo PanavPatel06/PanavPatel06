@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" role="img" aria-label="My toolbox">
+  <defs><pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#25231f" opacity=".32"/></pattern><linearGradient id="fade" x1="0" x2="1"><stop stop-color="#f5f1e9" stop-opacity="0"/><stop offset=".5" stop-color="#f5f1e9" stop-opacity=".96"/><stop offset="1" stop-color="#f5f1e9" stop-opacity="0"/></linearGradient></defs>
+  <rect width="1200" height="92" rx="10" fill="#f5f1e9"/><path d="M0 0h1200v92H0z" fill="url(#dots)"/><path d="M0 0h1200v92H0z" fill="url(#fade)"/>
+  <text x="42" y="58" fill="#171613" font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="700" font-style="italic">my toolbox</text>
+  <path d="M1114 23c1.5 17 4 19.5 21 21-17 1.5-19.5 4-21 21-1.5-17-4-19.5-21-21 17-1.5 19.5-4 21-21z" fill="#26231f"/>
+</svg>
